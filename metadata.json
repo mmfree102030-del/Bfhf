@@ -1,0 +1,6 @@
+{
+  "name": "Lucky POS",
+  "description": "Mobile POS, stock, expenses, thermal invoice printing, and profit reports for Lucky Cosmetics and Stationery (BDT).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
